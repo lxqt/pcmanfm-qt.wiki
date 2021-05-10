@@ -30,6 +30,8 @@ To filter files/folders more easily, you can *uncheck* the above-mentioned item 
 
 To remove filtering, just press `Escape` or click the Clear icon of the filter bar (`Ctrl + K` can also be used). If you had selected some files before removing the filter, your selection will be preserved.
 
+Let us call this a "transient filter bar". For the sake of consistency, if the filter bar is transient and *if there is no selection*, the first pressed `Space` will only select the *current item*, without starting filtering. The current item may be marked by widget styles in different ways, e.g. it may have a dotted rectangle around its name or a faded line below it. There can only be one current item inside a focused widget. In Qt, the current item is selected by `Space` and deselected by `Ctrl + Space` everywhere; hence making an exception for the first `Space` with the transient filter bar.
+
 ### Changing Folder Icons
 
 The icon of a folder can be changed in the *File Properties* dialog. Show *File Properties* by right clicking the folder and clicking *Properties* or by selecting it and pressing `Alt + Enter/Return`. There is a button on the top left of the `General` page. If you click it, a file dialog will be opened inside your active icon theme, where you could choose a customized icon for that folder.
