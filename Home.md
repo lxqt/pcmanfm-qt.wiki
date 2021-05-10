@@ -8,7 +8,7 @@ This document is about advanced and, in some cases, hidden properties or functio
 
 Tabs can be reordered by the mouse. In Addition, *if the main view is not split*, they can be detached or moved from one window to another.
 
-When there are more than one tab, to detach a tab, drag and drop it outside all windows of pcmanfm-qt. Then, a new window will be created for the dropped tab.
+When there are more than one tab, to detach a tab, drag and drop it outside all windows of PCManFM-Qt. Then, a new window will be created for the dropped tab.
 
 To move a tab to another window, drag and drop it into that window. If the source window has only one tab, it will disappear after the tab is moved.
 
@@ -16,7 +16,7 @@ To move a tab to another window, drag and drop it into that window. If the sourc
 
 If GVFS Trash support is installed, to delete a file permanently — in contrast to moving it into Trash — use `Shift + Delete`.
 
-If you do not want trash at all, you could uncheck Preferences → Behavior → File operations → Move deleted files to "trash bin" instead of erasing from disk.
+If you do not want Trash at all, you could uncheck Preferences → Behavior → File operations → Move deleted files to "trash bin" instead of erasing from disk.
 
 ### Forward/backward History
 
