@@ -22,6 +22,14 @@ If you do not want Trash at all, you could uncheck Preferences → Behavior → 
 
 Each tab of PCManFM-Qt has a forward/backward history. To access and use it, right click the "Go Back" and "Go Forward" buttons on the tool bar. You can move through the history by clicking the items of the right click menu.
 
+### Filter Bar
+
+If `View → Toolbars → Permanent filter bar` is checked, you should type inside the filter bar to filter files/folders. That may not be comfortable because you need to focus the filter bar for filtering and refocus the main view after filtering, e.g., by clicking inside them.
+
+To filter files/folders more easily, you can *uncheck* the above-mentioned item and type *inside the main view*. Once you type the first letter, the filter bar appears and filtering starts, while the main view keeps the focus.
+
+To remove filtering, just press `Escape` or click the Clear icon of the filter bar (`Ctrl + K` can also be used). If you had selected some files before removing the filter, your selection will be preserved.
+
 ### Changing Folder Icons
 
 The icon of a folder can be changed in the *File Properties* dialog. Show *File Properties* by right clicking the folder and clicking *Properties* or by selecting it and pressing `Alt + Enter/Return`. There is a button on the top left of the `General` page. If you click it, a file dialog will be opened inside your active icon theme, where you could choose a customized icon for that folder.
