@@ -46,7 +46,7 @@ A really hidden file has a name that starts with a dot. But, sometimes, you may 
 
 Some file managers have a way of making files "virtually hidden". Technically, those files are not hidden but only treated as hidden by the file managers in question.
 
-PCManFM-Qt has the above-mentioned functionality. To hide files without renaming them, create the file `.hidden` inside its parent directory and add to it the names of the files you want to hide in separate lines.
+PCManFM-Qt has the above-mentioned functionality. To hide files without renaming them, create the file `.hidden` inside their parent directory and add to it the names of the files you want to hide in separate lines.
 
 For example, you may create `~/.hidden` as:
 
