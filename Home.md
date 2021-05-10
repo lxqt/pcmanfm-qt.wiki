@@ -18,7 +18,7 @@ If GVFS Trash support is installed, to delete a file permanently — in contrast
 
 If you do not want Trash at all, you could uncheck Preferences → Behavior → File operations → Move deleted files to "trash bin" instead of erasing from disk.
 
-### Forward/backward History
+### Forward/Backward History
 
 Each tab of PCManFM-Qt has a forward/backward history. To access and use it, right click the "Go Back" and "Go Forward" buttons on the tool bar. You can move through the history by clicking the items of the right click menu.
 
