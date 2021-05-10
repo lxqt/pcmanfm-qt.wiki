@@ -24,7 +24,7 @@ Each tab of PCManFM-Qt has a forward/backward history. To access and use it, rig
 
 ### Changing Folder Icons
 
-The icon of a folder can be changed in it *File Properties* dialog. Show *File Properties* by right clicking the folder and clicking *Properties* or by selecting it and pressing `Alt + Enter/Return`. There is a button on the top left of the `General` page. If you click it, a file dialog will be opened inside your active icon theme, where you can choose a customized icon for that folder.
+The icon of a folder can be changed in the *File Properties* dialog. Show *File Properties* by right clicking the folder and clicking *Properties* or by selecting it and pressing `Alt + Enter/Return`. There is a button on the top left of the `General` page. If you click it, a file dialog will be opened inside your active icon theme, where you can choose a customized icon for that folder.
 
 To remove the customized icon of a folder, open it, show the hidden files inside it and delete the hidden file named `.directory`.
 
