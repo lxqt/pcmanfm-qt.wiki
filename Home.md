@@ -24,12 +24,28 @@ Each tab of PCManFM-Qt has a forward/backward history. To access and use it, rig
 
 ### Changing Folder Icons
 
-The icon of a folder can be changed in the *File Properties* dialog. Show *File Properties* by right clicking the folder and clicking *Properties* or by selecting it and pressing `Alt + Enter/Return`. There is a button on the top left of the `General` page. If you click it, a file dialog will be opened inside your active icon theme, where you can choose a customized icon for that folder.
+The icon of a folder can be changed in the *File Properties* dialog. Show *File Properties* by right clicking the folder and clicking *Properties* or by selecting it and pressing `Alt + Enter/Return`. There is a button on the top left of the `General` page. If you click it, a file dialog will be opened inside your active icon theme, where you could choose a customized icon for that folder.
 
 To remove the customized icon of a folder, open it, show the hidden files inside it and delete the hidden file named `.directory`.
 
 Icons of files cannot be changed because they show their mime types; they depend on the active icon theme.
 
-### Hiding Items Without Renaming Them
+### Hiding Files/Folders without Renaming Them
+
+A really hidden file has a name that starts with a dot. But, sometimes, you may not want to rename a file to make it hidden, e.g., when that file is used by an app. Also, folders like `lost+found` belong to root and should not be renamed.
+
+Some file managers have a way of making files "virtually hidden". Technically, those files are not hidden but only treated as hidden by the file managers in question.
+
+PCManFM-Qt has the above-mentioned functionality. To make a file "virtually hidden", create the file `.hidden` inside its parent directory and add to it the names of the files you want to hide in separate lines.
+
+For example, you may create `~/.hidden` as:
+
+```
+Public
+Templates
+Certain File
+```
+
+Then, the folders `Public` and `Templates` as well as the file `Certain File` inside your home directory are treated as hidden by PCManFM-Qt and some other file managers.
 
 ### Custom Actions
