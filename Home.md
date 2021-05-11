@@ -34,6 +34,14 @@ Let us call this a "transient filter bar". For the sake of consistency, if the f
 
 For pasting text into the transient filter bar, press `Shift + Insert` inside the view. Of course, you could also show and focus the filter bar with `Ctrl + I` but `Shift + Insert` guarantees that the focus remains on the view.
 
+### Bulk Renaming
+
+Bulk Renaming is a method of renaming multiple files without getting a prompt dialog for each one.
+
+To rename files in bulk, select them and press `Ctrl + F2` or click `Edit → Bulk Rename`. A dialog will show up, in which you could choose a name that is suffixed by `#`. `#` will be replaced by consecutive numbers, starting from 0 or any number you might choose in the spin-box of the Bulk Rename dialog. You could also put `#` at the start of the name or inside it.
+
+If you confirm the dialog by pressing OK or `Enter`, the selected files will be renamed according to your chosen pattern, while their extensions, if any, will be preserved.
+
 ### Changing Folder Icons
 
 The icon of a folder can be changed in the *File Properties* dialog. Show *File Properties* by right clicking the folder and clicking *Properties* or by selecting it and pressing `Alt + Enter/Return`. There is a button on the top left of the `General` page. If you click it, a file dialog will be opened inside your active icon theme, where you could choose a customized icon for that folder.
