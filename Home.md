@@ -68,4 +68,38 @@ Certain File
 
 Then, the folders `Public` and `Templates` as well as the file `Certain File` inside your home directory are treated as hidden by PCManFM-Qt and some other file managers.
 
+### Thumbnails
+
+PCManFM-Qt (actually, `libfm-qt`) creates thumbnails of images internally but it can also use external thumbnailers for other kinds of files.
+
+User-defined thumbnailers can be created inside the directory `~/.local/share/thumbnailers`. For each new thumbnailer to be seen, PCManFM-Qt needs to be restarted from *LXQt Session Settings* → *Desktop*.
+
+The following examples show how to add user-defined thumbnailers for DjVu and PDF files. You can use them as guide for creating other kinds of thumbnailers.
+
+To have thumbnails for DjVu files, create a file like `~/.local/share/thumbnailers/djvu-djvu.thumbnailer` as,
+
+```
+[Thumbnailer Entry]
+Exec=ddjvu -format=tiff -page=1 -size=%sx%s %i %o
+MimeType=image/vnd.djvu+multipage;image/vnd.djvu;
+```
+
+Then restart PCManFM-Qt. Of course, you need `ddjvu`, which belongs to `djvulibre`.
+
+For PDF files, you can install `graphicsmagick` and create `~/.local/share/thumbnailers/graphicsmagick-pdf.thumbnailer` as,
+
+```
+[Thumbnailer Entry]
+Exec=gm convert -quality 100 -thumbnail %s -flatten %i\[0\] %o
+MimeType=application/pdf;application/x-pdf;image/pdf;application/x-gzpostscript;application/postscript;application/vnd.ms-xpsdocument;
+```
+
+Again, restart PCManFM-Qt.
+
+The file can have any name but its extension should be `.thumbnailer`. It should start with `[Thumbnailer Entry]` and have two keys, namely, `Exec` and `MimeType`.
+
+The value of the `MimeType` key tells which file types should have thumbnails.
+
+The value of the `Exec` key tells how thumbnails are created. It is a command-line that depends on the thumbnailing application but it always includes three elements: `%s` for the image size, `%i` for the "input" (the file whose thumbnail should be created), and `%o` for the "output" (the thumbnail itself). You need to be familiar with the thumbnailing application to know how it can create an image with a specific size out of a file. Then replace input, output and image size with `%i`, `%o` and `%s` in its command-line respectively and put it in front of `Exec=`.
+
 ### Custom Actions
