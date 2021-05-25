@@ -74,7 +74,7 @@ PCManFM-Qt (actually, `libfm-qt`) creates thumbnails of images internally but it
 
 User-defined thumbnailers can be created inside the directory `~/.local/share/thumbnailers`. For each new thumbnailer to be seen, PCManFM-Qt needs to be restarted from *LXQt Session Settings* → *Desktop*.
 
-The following examples show how to add user-defined thumbnailers for DjVu and PDF files. You can use them as guide for creating other kinds of thumbnailers.
+The following examples show how to add user-defined thumbnailers for DjVu and PDF files. You can use them as a guide for creating other kinds of thumbnailers.
 
 To have thumbnails for DjVu files, create a file like `~/.local/share/thumbnailers/djvu-djvu.thumbnailer` as,
 
