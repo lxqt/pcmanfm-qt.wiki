@@ -68,6 +68,8 @@ Certain File
 
 Then, the folders `Public` and `Templates` as well as the file `Certain File` inside your home directory are treated as hidden by PCManFM-Qt and some other file managers.
 
+*NOTE:* Editing `.hidden` does not have an immediate effect because `GLib` (which does the file management in PCManFM-Qt) uses cache. It will take effect the next time its containing folder is opened. You could also wait a few seconds and reload the folder.
+
 ### Thumbnails
 
 PCManFM-Qt (actually, `libfm-qt`) creates thumbnails of images internally but it can also use external thumbnailers for other kinds of files.
