@@ -52,6 +52,16 @@ To remove the customized icon of a folder, open it, show the hidden files inside
 
 Icons of files cannot be changed because they show their mime types; they depend on the active icon theme.
 
+### Emblems
+
+The first tab of File Properties dialog has a button for adding an emblem to a file — or a selection of files — and another button for clearing it. Emblems are small icons that appear at the bottom right corner of the main icon and should be chosen from the active icon theme. They require GVFS.
+
+Emblems are user-specific. They are not really added to files but are attributed to them by the current user. So, they are not preserved when files are copied or transferred.
+
+GVFS allows multiple emblems for each file but the File Properties dialog only sets one because the other corners of a file's icon are preserved for other purposes (like the symlink emblem).
+
+Emblems can be used to distinguish certain files visually, especially non-folder files, whose icons cannot be changed.
+
 ### Hiding Files/Folders without Renaming Them
 
 A really hidden file has a name that starts with a dot. But, sometimes, you may not want to rename a file to make it hidden, e.g., when that file is used by an app. Also, folders like `lost+found` belong to root and should not be renamed.
