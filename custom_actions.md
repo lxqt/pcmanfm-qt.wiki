@@ -96,7 +96,7 @@ Exec=pcmanfm-qt -w %f
 Name=Default profile
 ```
 
-To have more flexible and complex custom actions, you can make executable Bash scripts and put their paths as the value of `Exec`. In most systems, executables could be called also by their names if they are put inside the directory `~/bin`. If that is not the case in your distro, you might want to add that directory to your `PATH` environment variable (consult your distro documentation).
+To have a more flexible and complex custom action, you can make an executable Bash script and put its path plus an appropriate [parameter](#parameters_table) as the value of `Exec`. In most systems, executables could also be called by their names if they are put inside the directory `~/bin`. If that is not the case in your distro, you might want to add that directory to your `PATH` environment variable (consult your distro documentation).
 
 ### Menu Definition
 
