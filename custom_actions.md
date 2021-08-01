@@ -24,7 +24,7 @@ Please note that, if the value of a key is a list, you should put `;` after each
 
 ### Profile Definition
 
-A profile tells the action what to do. Each profile that is defined in the `Profiles` key must be defined in a `[X-Action-Profile profile-id]` group, where "profile-id" is its identifying string, like `[X-Action-Profile profile-zero]`. The group can have the following keys:
+A profile tells the action what to do. Each profile that is added to the `Profiles` key must be defined in a `[X-Action-Profile profile-id]` group, where "profile-id" is its identifying string, like `[X-Action-Profile profile-zero]`. The group can have the following keys:
 
 | Key              | Description |
 |------------------|-------------|
