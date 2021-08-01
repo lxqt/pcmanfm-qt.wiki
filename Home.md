@@ -145,3 +145,5 @@ You cannot open files in the admin mode, unless the associated applications supp
 Because the admin mode is provided by GVFS, PCManFM-Qt just calls it, without having control over it. For example, it has a time-out, after which, the root password will be asked again. PCManFM-Qt cannot change that.
 
 ### Custom Actions
+
+Got to [Custom Actions](custom_actions.md).
