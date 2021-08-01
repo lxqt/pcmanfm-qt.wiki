@@ -12,13 +12,13 @@ A custom action is a "desktop entry" inside the directroy `~/.local/share/file-m
 
 | Key           | Description |
 |---------------|-------------|
-| `Type`        | This can be `Action` or `Menu`. The latter creates a sub-menu with more actions. See [Menu Definition](#menu_definition). |
+| `Type`        | This can be `Action` or `Menu`. The latter creates a sub-menu with more actions. See [Menu Definition](#menu-definition). |
 | `Name`        | The label of the action, as it appears in the context menu.<br>Its localized variant can also be added, like `Name[it]=...`. |
 | `Icon`        | The name of a theme icon. |
 | `Description` | A free description of the action.<br>Defaults to empty. |
 | `Enabled`     | A user might define many actions or menus, and choose to only enable some of them from time to time.<br>Defaults to `true`. |
 | `Folders`     | A list of paths the current base directory must be in for the action to appear.<br>A folder path may be negated (e.g. `/data; !/data/resources/secret;`).<br>The `*` character is accepted as a wildcard, replacing any level(s) of subdirectory (e.g. `/music; /video; !*/secret;`).<br>Defaults to `/`. |
-| `Profiles`    | The ordered list of the profiles attached to this action, e.g. `profile-zero;profile-one;` See [Profile Definition](#profile_definition). |
+| `Profiles`    | The ordered list of the profiles attached to this action, e.g. `profile-zero;profile-one;` See [Profile Definition](#profile-definition). |
 
 ### Profile Definition
 
@@ -104,7 +104,7 @@ A menu action defines a sub-menu with more actions. Its keys are like those of o
 |-------------|-------------|
 | `ItemsList` | The ordered list of the actions attached to this menu.<br>Each element of this strings list is the ID of an action (its file name minus ".desktop"), e.g. `root-editor;set_wallpaper;`
 
-For example, if we have the two actions that were defined under the section [Profile Definition](#profile_definition), we could create `~/.local/share/file-manager/actions/misc-actions.desktop` as:
+For example, if we have the two actions that were defined under the section [Profile Definition](#profile-definition), we could create `~/.local/share/file-manager/actions/misc-actions.desktop` as:
 
 ```
 [Desktop Entry]
