@@ -4,6 +4,20 @@
 
 This document is about advanced and, in some cases, hidden properties or functionalities of PCManFM-Qt.
 
+Table of Contents
+=================
+- [Tab DND](#tab-dnd)
+- [Permanently Deleting Files](#permanently-deleting-files)
+- [Forward/Backward History](#forwardbackward-history)
+- [Filter Bar](#filter-bar)
+- [Bulk Renaming](#bulk-renaming)
+- [Changing Folder Icons](#changing-folder-icons)
+- [Emblems](#emblems)
+- [Hiding Files/Folders without Renaming Them](#hiding-filesfolders-without-renaming-them)
+- [Thumbnails](#thumbnails)
+- ["Admin Mode" vs. Root Instance](#admin-mode-vs-root-instance)
+- [Custom Actions](#custom-actions)
+
 ### Tab DND
 
 Tabs can be reordered by the mouse. In Addition, under X11 and *if the main view is not split*, they can be detached or moved from one window to another.
@@ -116,9 +130,9 @@ The value of the `MimeType` key tells which file types should have thumbnails.
 
 The value of the `Exec` key tells how thumbnails are created. It is a command-line that depends on the thumbnailing application but it always includes three elements: `%s` for the image size, `%i` for the "input" (the file whose thumbnail should be created), and `%o` for the "output" (the thumbnail itself). You need to be familiar with the thumbnailing application to know how it can create an image with a specific size out of a file. Then replace input, output and image size with `%i`, `%o` and `%s` in its command-line respectively and put it in front of `Exec=`.
 
-### "Admin" Mode vs. Root Instance
+### "Admin Mode" vs. Root Instance
 
-PCManFM-Qt can be launched as root under X11. The menu-item that does that is `Tools → Open Tab in Root Instance`. The command in `Preferences → Advanced → Switch use command` should be something like this:
+PCManFM-Qt can be launched as root under X11. The menu-item that does that is `Tools → Open Tab in Root Instance`. The command in `Preferences → Advanced → Switch user command` should be something like this:
 
 ```
 lxsudo dbus-run-session -- %s
@@ -126,7 +140,7 @@ lxsudo dbus-run-session -- %s
 
 But a root instance may not be safe for various reasons. Moreover, no root instance is possible under Wayland. If you only want to transfer files that are owned by root, you could use the admin mode instead. Its menu-item is `Tools → Open Tab in Admin Mode`. The admin mode requires GVFS, which is an important optional dependency of PCManFM-Qt (`libfm-qt`).
 
-You cannot open files in the admin mode, unless the associated applications support it. Most apps don't, especially Qt apps (however, FeatherPad can open text files in the admin mode if the user has the reading permission). But it can be useful with file transference.
+You cannot open files in the admin mode, unless the associated applications support it. Most apps do not, especially Qt apps (however, FeatherPad can open text files in the admin mode if the user has the reading permission). But it can be useful with file transference.
 
 Because the admin mode is provided by GVFS, PCManFM-Qt just calls it, without having control over it. For example, it has a time-out, after which, the root password will be asked again. PCManFM-Qt cannot change that.
 
