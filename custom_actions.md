@@ -132,3 +132,7 @@ ItemsList=action1_id;action2_id;action3_id;...;
 ```
 
 `ItemsList` is as in [Menu Definition](#menu-definition) but, here, it defines the order of top-level actions, as they appear in the context menu.
+
+### More Examples
+
+Some custom actions are available [here](https://github.com/stefonarch/custom-actions).
