@@ -146,4 +146,4 @@ Because the admin mode is provided by GVFS, PCManFM-Qt just calls it, without ha
 
 ### Custom Actions
 
-Got to [Custom Actions](custom_actions.md).
+Got to [Custom Actions](https://github.com/lxqt/pcmanfm-qt/wiki/custom_actions).
