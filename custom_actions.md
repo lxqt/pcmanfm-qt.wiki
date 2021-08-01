@@ -119,3 +119,16 @@ ItemsList=root-editor;set_wallpaper;
 Then, if a text or image file is right clicked, a sub-menu item with the name "Miscellaneous Actions" will appear in its context menu and the relevant action will be in its sub-menu.
 
 The particular sub-menu created above is not useful in itself but shows how to group actions in sub-menus. For example, you can put all actions whose `MimeTypes` key is `inode/directory;` inside a "Folder Actions" sub-menu to have an uncluttered context menu.
+
+If the actions of a sub-menu are shown together (when their `MimeTypes` overlap), their order will be the same as in `ItemsList`.
+
+### Order of Actions
+
+By default, top-level actions appear in alphabetical order (if they can appear together at all) but you can give them a different order by creating `~/.local/share/file-manager/actions/level-zero.directory` as:
+
+```
+[Desktop Entry]
+ItemsList=action1_id;action2_id;action3_id;...;
+```
+
+`ItemsList` is as in [Menu Definition](#menu-definition) but, here, it defines the order of top-level actions, as they appear in the context menu.
