@@ -17,7 +17,6 @@ A custom action is a "desktop entry" inside the directroy `~/.local/share/file-m
 | `Icon`        | The name of a theme icon. |
 | `Description` | A free description of the action.<br>Defaults to empty. |
 | `Enabled`     | A user might define many actions or menus, and choose to only enable some of them from time to time.<br>Defaults to `true`. |
-| `Folders`     | A list of paths the current base directory must be in for the action to appear.<br>A folder path may be negated (e.g. `/data;!/data/resources/secret;`).<br>The `*` character is accepted as a wildcard, replacing any level(s) of subdirectory (e.g. `/music;/video;!*/secret;`).<br>Defaults to `/;`. |
 | `Profiles`    | The ordered list of the profiles attached to this action, e.g. `profile-zero;profile-one;` See [Profile Definition](#profile-definition). |
 
 Please note that, if the value of a key is a list, you should put `;` after each element of that list, even when the list has a single element.
@@ -32,7 +31,10 @@ A profile tells the action what to do. Each profile that is added to the `Profil
 | `Exec`           | The command to execute, possibly with arguments. [Parameters](#parameters_table) are often used with this key. |
 | `MimeTypes`      | The MIME type(s) list with which this action appears.<br>Each mimetype may be fully specified (e.g. `audio/mpeg;`), or as a group (e.g. `image/*;`).<br>Mimetypes may be negated (e.g. `audio/*;!audio/mpeg;`).<br>Some of well-known mimetypes include:<br> ● all/all: matches all items<br> ● all/allfiles: matches only files<br> ● inode/directory: matches only directories |
 | `Basenames`      | A list of base directory names the selection should match for this profile to appear.<br>The `*` character is accepted as a wildcard.<br>Base names may be negated (e.g. `*;!*.h;`).<br>Defaults to `*;`. |
+| `Folders`        | A list of paths the current base directory must be in for the action to appear.<br>A folder path may be negated (e.g. `/data;!/data/resources/secret;`).<br>The `*` character is accepted as a wildcard, replacing any level(s) of subdirectory (e.g. `/music;/video;!*/secret;`).<br>Defaults to `/;`. |
 | `SelectionCount` | Whether this profile may be selected depending of the count of the selection.<br>This is a string of the form "{< *or* = *or* >} NUMBER".<br>Examples of valid strings are: `=1`, `>1`, `<10` *(do not forget the `=` sign after the key)*.<br>Defaults to `>0`. |
+
+Except for `Exec`, all the above keys may also appear in an [action](#action-definition).
 
 <a name="parameters_table"></a>List of parameters, used with `Exec` (the most common ones are %f, %F, %u and %U):
 
@@ -104,7 +106,7 @@ A menu action defines a sub-menu with more actions. Its keys are like those of o
 
 | Key         | Description |
 |-------------|-------------|
-| `ItemsList` | The ordered list of the actions attached to this menu.<br>Each element of this strings list is the ID of an action (its file name minus ".desktop"), e.g. `root-editor;set_wallpaper;`
+| `ItemsList` | The ordered list of the actions attached to this menu.<br>Each element of this strings list is the ID of an action (its file name minus ".desktop"), e.g. `root-editor;set_wallpaper;` |
 
 For example, if we have the two actions that were defined under the section [Profile Definition](#profile-definition), we could create `~/.local/share/file-manager/actions/misc-actions.desktop` as:
 
