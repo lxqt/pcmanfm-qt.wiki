@@ -16,6 +16,7 @@ Table of Contents
 - [Hiding Files/Folders without Renaming Them](#hiding-filesfolders-without-renaming-them)
 - [Thumbnails](#thumbnails)
 - ["Admin Mode" vs. Root Instance](#admin-mode-vs-root-instance)
+- [Trusting Executables](#trusting-executables)
 - [Custom Actions](#custom-actions)
 
 ### Tab DND
@@ -143,6 +144,16 @@ But a root instance may not be safe for various reasons. Moreover, no root insta
 You cannot open files in the admin mode, unless the associated applications support it. Most apps do not, especially Qt apps (however, FeatherPad can open text files in the admin mode if the user has the reading permission). But it can be useful with file transference.
 
 Because the admin mode is provided by GVFS, PCManFM-Qt just calls it, without having control over it. For example, it has a time-out, after which, the root password will be asked again. PCManFM-Qt cannot change that.
+
+### Trusting Executables
+
+By default, executable files are not "trusted", which means that a prompt dialog will be shown if the user (double) clicks them. Desktop entries (files whose real names end with `.desktop`), that are not inside `~/.local/share/applications`or `/usr/share/applications`, may have a special emblem on their icons, showing that they are not trusted. The emblem depends on the icon set but, usually, it is like an exclamation mark. Other kinds of executables do not have this emblem.
+
+You can select the option `Preferences → Behavior → Launch executable files without prompt` to remove the prompt for all executables but, by doing so, you might compromise your system because you might click a suspicious executable unintentionally.
+
+There is a safer way of trusting executables: you could right click them and check "Trust this executable" (or "Trust selected executables" in the case of multiple selection) if you really trust them. If an executable is a desktop entry, its special emblem will disappear.
+
+Like some other important properties, trusting executables requires GVFS. Without GVFS, the trust state will be lost in the next session.
 
 ### Custom Actions
 
