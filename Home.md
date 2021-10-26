@@ -147,7 +147,7 @@ Because the admin mode is provided by GVFS, PCManFM-Qt just calls it, without ha
 
 ### Trusting Executables
 
-By default, executable files are not "trusted", which means that a prompt dialog will be shown if the user (double) clicks them. Desktop entries (files whose real names end with `.desktop`), that are not inside `~/.local/share/applications`or `/usr/share/applications`, may have a special emblem on their icons, showing that they are not trusted. The emblem depends on the icon set but, usually, it is like an exclamation mark. Other kinds of executables do not have this emblem.
+By default, executable files are not "trusted", which means that a prompt dialog will be shown if the user (double) clicks them. Desktop entries (files whose real names end with `.desktop`), that are not inside `~/.local/share/applications` or `/usr/share/applications`, may have a special emblem on their icons, showing that they are not trusted. The emblem depends on the icon set but, usually, it is like an exclamation mark. Other kinds of executables do not have this emblem.
 
 You can select the option `Preferences → Behavior → Launch executable files without prompt` to remove the prompt for all executables but, by doing so, you might compromise your system because you might click a suspicious executable unintentionally.
 
