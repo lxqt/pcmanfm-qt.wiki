@@ -24,9 +24,9 @@ Table of Contents
 
 ### GVFS
 
-GVFS is an important optional dependency of PCManFM-Qt (`libfm-qt`). Although PCManFM-Qt does not depend on it explicitly, it provides important functionalities like Trash support, and more. Its name appears in several places of the current document.
+GVFS is an important optional dependency of PCManFM-Qt (`libfm-qt`). Although PCManFM-Qt does not depend on it explicitly, it provides important functionalities like Trash support. Its name appears in several places of the current document.
 
-It is highly recommended that you install the GVFS packages that you may need from your distro repository.
+It is highly recommended that you install the GVFS packages that you may need from your distro repository. If you do not know what each GVFS package does, install all of them.
 
 ### View Modes
 
