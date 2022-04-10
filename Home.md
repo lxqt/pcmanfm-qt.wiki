@@ -42,9 +42,11 @@ But each folder can also have customized view settings of its own. To customize 
 
 For example, if you have a folder containing images, you could check the above-mentioned menu item for it and click the "Thumbnail View" toolbar button. Then, that folder will always show big thumbnails of images (their size can be changed in Preferences → Display → Size of thumbnails), while other folders will have the default view mode.
 
-If you also want to customize a folder *and* all its sub-folders, you should also check "Preserve Settings Recursively from Here" in the same menu. With that item checked, any change in view settings of the folder is preserved for its sub-folders too. If you change the view settings of a sub-folder separately, it will be temporary because it should take its permanent settings from the parent folder.
+If you want to customize a folder *and* all its sub-folders, you should check "Preserve Settings Recursively from Here" in the same menu instead. With that item checked, any change in view settings of the folder is preserved for its sub-folders too. If you change the view settings of a sub-folder *separately*, the changes will be temporary because it should take its permanent settings from the parent folder.
 
 The above-mentioned menu may also have other items, whose functioning you could easily guess.
+
+The view mode of a customized folder is reflected by its tab icon. The existence of a tab icon is a sign of view customization.
 
 ### Tab DND
 
