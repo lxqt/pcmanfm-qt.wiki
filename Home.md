@@ -7,6 +7,8 @@ This document is about advanced and, in some cases, hidden properties or functio
 Table of Contents
 =================
 - [GVFS](#gvfs)
+- [View Modes](#view-modes)
+- [Customizing View Settings](#customizing-view-settings)
 - [Tab DND](#tab-dnd)
 - [Permanently Deleting Files](#permanently-deleting-files)
 - [Forward/Backward History](#forwardbackward-history)
@@ -25,6 +27,24 @@ Table of Contents
 GVFS is an important optional dependency of PCManFM-Qt (`libfm-qt`). Although PCManFM-Qt does not depend on it explicitly, it provides important functionalities like Trash support, and more. Its name appears in several places of the current document.
 
 It is highly recommended that you install the GVFS packages that you may need from your distro repository.
+
+### View Modes
+
+PCManFM-Qt has four view modes: icon view, thumbnail view, compact view, and detailed list view. You can choose the default mode in Preferences → Behavior → Default view mode (it is icon view by default).
+
+In addition, there are four toolbar buttons for changing the mode. They do not change the default mode, but you can use them to switch to another mode temporarily. For example, if the default mode is icon view and you need a detailed list temporarily, you could click the "Detailed List" button on toolbar. Also, see [Customizing View Settings](#customizing-view-settings).
+
+### Customizing View Settings
+
+The item sorting, showing of hidden items and view mode can be changed globally. The item sorting and visibility of hidden items can be changed by using the folder's right-click menu; then subsequent windows will reflect the changes. The view mode can be changed permanently only in Preferences (see [View Modes](#view-modes)).
+
+But each folder can also have customized view settings of its own. To customize a folder, check `View → Customized View Settings → Preserve Settings for This Folder` or, more easily, right click the tab and check the same menu item. After that, any change in the view settings of that folder — including the view mode, that can be changed by using view toolbar buttons — will be preserved for it, without affecting other folders.
+
+For example, if you have a folder containing images, you could check the above-mentioned menu item for it and click the "Thumbnail View" toolbar button. Then, that folder will always show big thumbnails of images (their size can be changed in Preferences → Display → Size of thumbnails), while other folders will have the default view mode.
+
+If you also want to customize a folder *and* all its sub-folders, you should also check "Preserve Settings Recursively from Here" in the same menu. With that item checked, any change in view settings of the folder is preserved for its sub-folders too. If you change the view settings of a sub-folder separately, it will be temporary because it should take its permanent settings from the parent folder.
+
+The above-mentioned menu may also have other items, whose functioning you could easily guess.
 
 ### Tab DND
 
