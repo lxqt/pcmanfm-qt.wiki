@@ -6,6 +6,7 @@ This document is about advanced and, in some cases, hidden properties or functio
 
 Table of Contents
 =================
+- [GVFS](#gvfs)
 - [Tab DND](#tab-dnd)
 - [Permanently Deleting Files](#permanently-deleting-files)
 - [Forward/Backward History](#forwardbackward-history)
@@ -18,6 +19,12 @@ Table of Contents
 - ["Admin Mode" vs. Root Instance](#admin-mode-vs-root-instance)
 - [Trusting Executables](#trusting-executables)
 - [Custom Actions](#custom-actions)
+
+### GVFS
+
+GVFS is an important optional dependency of PCManFM-Qt (`libfm-qt`). Although PCManFM-Qt does not depend on it explicitly, it provides important functionalities like Trash support, and more. Its name appears in several places of the current document.
+
+It is highly recommended that you install the GVFS packages that you may need from your distro repository.
 
 ### Tab DND
 
@@ -139,7 +146,7 @@ PCManFM-Qt can be launched as root under X11. The menu-item that does that is `T
 lxsudo dbus-run-session -- %s
 ```
 
-But a root instance may not be safe for various reasons. Moreover, no root instance is possible under Wayland. If you only want to transfer files that are owned by root, you could use the admin mode instead. Its menu-item is `Tools → Open Tab in Admin Mode`. The admin mode requires GVFS, which is an important optional dependency of PCManFM-Qt (`libfm-qt`).
+But a root instance may not be safe for various reasons. Moreover, no root instance is possible under Wayland. If you only want to transfer files that are owned by root, you could use the admin mode instead. Its menu-item is `Tools → Open Tab in Admin Mode`. The admin mode requires GVFS.
 
 You cannot open files in the admin mode, unless the associated applications support it. Most apps do not, especially Qt apps (however, FeatherPad can open text files in the admin mode if the user has the reading permission). But it can be useful with file transference.
 
