@@ -9,6 +9,7 @@ Table of Contents
 - [GVFS](#gvfs)
 - [View Modes](#view-modes)
 - [Customizing View Settings](#customizing-view-settings)
+- [Mouse Wheel Scrolling](#mouse-wheel-scrolling)
 - [Tab DND](#tab-dnd)
 - [Permanently Deleting Files](#permanently-deleting-files)
 - [Forward/Backward History](#forwardbackward-history)
@@ -47,6 +48,25 @@ If you want to customize a folder *and* all its sub-folders, you should check "P
 The above-mentioned menu may also have other items, whose functioning you could easily guess.
 
 The view mode of a customized folder is reflected by its tab icon. The existence of a tab icon is a sign of view customization.
+
+### Mouse Wheel Scrolling
+
+Wheel scrolling over the scroll-bar follows Qt's default behavior. But when the cursor is inside the main view, the behavior depends on the view mode, as is explained here.
+
+In the icon and thumbnail views, which support large icons, Qt's default scroll jumps can make it difficult to keep track of items. As a workaround and for user convenience, the scrolling is made smooth and its speed in made dependent on the icon size. The following table shows the speed inside icon and thumbnail views.
+
+| Icon Size        | Scroll Speed |
+|------------------|--------------|
+| 256              | half the row |
+| ≥ 96 and < 256   | one row      |
+| ≥ 64 and < 96    | two rows     |
+| < 64             | DE setting   |
+
+Under LXQt, the DE setting can be changed in `Keyboard and Mouse Settings → Mouse → Wheel scroll lines`.
+
+In the detailed list and compact modes, the scroll speed is always that of the DE. Moreover, because of a Qt bug in updating views with huge numbers of items, an option is added for disabling smooth scrolling in those modes (Preferences → Display → Disable smooth  scrolling in list and compact modes).
+
+With smooth scrolling, if you want the minimum speed, press `Shift` while turning the mouse wheel.
 
 ### Tab DND
 
