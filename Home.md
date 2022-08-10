@@ -53,7 +53,7 @@ The view mode of a customized folder is reflected by its tab icon. The existence
 
 Wheel scrolling over the scroll-bar follows Qt's default behavior. But when the cursor is inside the main view, the behavior depends on the view mode, as is explained here.
 
-In the icon and thumbnail views, which support large icons, Qt's default scroll jumps can make it difficult to keep track of items. As a workaround and for user convenience, the scrolling is made smooth and its speed in made dependent on the icon size. The following table shows the speed inside icon and thumbnail views.
+In the icon and thumbnail views, which support large icons, Qt's default scroll jumps can make it difficult to keep track of items. As a workaround and for user convenience, the scrolling is made smooth and its speed is made dependent on the icon size. The following table shows the speed inside icon and thumbnail views.
 
 | Icon Size        | Scroll Speed |
 |------------------|--------------|
