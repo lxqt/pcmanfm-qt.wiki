@@ -104,7 +104,7 @@ For pasting text into the transient filter bar, press `Shift + Insert` inside th
 
 Bulk Renaming is a method of renaming multiple files without getting a prompt dialog for each one.
 
-To rename files in bulk, select them and press `Ctrl + F2` or click `Edit → Bulk Rename`. A dialog will show up, in which you could choose a name that is suffixed by `#`. `#` will be replaced by consecutive numbers, starting from 0 or any number you might choose in the spin-box of the Bulk Rename dialog. You could also put `#` at the start of the name or inside it.
+To rename files in bulk, select them and press `SHIFT + F2` or click `Edit → Bulk Rename`. A dialog will show up, in which you could choose a name that is suffixed by `#`. `#` will be replaced by consecutive numbers, starting from 0 or any number you might choose in the spin-box of the Bulk Rename dialog. You could also put `#` at the start of the name or inside it.
 
 If you confirm the dialog by pressing OK or `Enter`, the selected files will be renamed according to your chosen pattern, while their extensions, if any, will be preserved.
 
