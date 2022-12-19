@@ -72,7 +72,7 @@ With smooth scrolling, if you want the minimum speed, press `Shift` while turnin
 
 Tabs can be reordered by the mouse. In Addition, *if the main view is not split*, they can be detached or moved from one window to another.
 
-When there are more than one tab, to detach a tab, drag and drop it outside all windows of PCManFM-Qt. Then, a new window will be created for the dropped tab.
+When there is more than one tab, to detach a tab, drag and drop it outside all windows of PCManFM-Qt. Then, a new window will be created for the dropped tab.
 
 To move a tab to another window, drag and drop it into that window. If the source window has only one tab, it will disappear after the tab is moved.
 
