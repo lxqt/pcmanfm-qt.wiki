@@ -64,7 +64,7 @@ In the icon and thumbnail views, which support large icons, Qt's default scroll 
 
 Under LXQt, the DE setting can be changed in `Keyboard and Mouse Settings → Mouse → Wheel scroll lines`.
 
-In the detailed list and compact modes, the scroll speed is always that of the DE.
+In the detailed list mode, the scroll speed is always that of the DE. In the compact mode, at most one column is scrolled at a time.
 
 If you want the minimum speed, press `Shift` while turning the mouse wheel inside the view.
 
