@@ -51,9 +51,9 @@ The view mode of a customized folder is reflected by its tab icon. The existence
 
 ### Mouse Wheel Scrolling
 
-Wheel scrolling over the scroll-bar follows Qt's default behavior. But when the cursor is inside the main view, the behavior depends on the view mode, as is explained here.
+Wheel scrolling over the scroll-bar follows Qt's default behavior. But when the cursor is inside the main view, the behavior depends on the view mode, as explained here.
 
-In the icon and thumbnail views, which support large icons, Qt's default scroll jumps can make it difficult to keep track of items. As a workaround and for user convenience, the scrolling is made smooth and its speed is made dependent on the icon size. The following table shows the speed inside icon and thumbnail views.
+In the icon and thumbnail views, which support large icons, Qt's default scroll jumps can make it difficult to keep track of items. As a workaround and for user convenience, the scrolling is smooth by default and its speed depends on the icon size. The following table shows the speed inside icon and thumbnail views.
 
 | Icon Size        | Scroll Speed |
 |------------------|--------------|
@@ -64,9 +64,11 @@ In the icon and thumbnail views, which support large icons, Qt's default scroll 
 
 Under LXQt, the DE setting can be changed in `Keyboard and Mouse Settings → Mouse → Wheel scroll lines`.
 
-In the detailed list and compact modes, the scroll speed is always that of the DE. Moreover, because of a Qt bug in updating views with huge numbers of items, an option is added for disabling smooth scrolling in those modes (Preferences → Display → Disable smooth  scrolling in list and compact modes).
+In the detailed list and compact modes, the scroll speed is always that of the DE.
 
-With smooth scrolling, if you want the minimum speed, press `Shift` while turning the mouse wheel.
+If you want the minimum speed, press `Shift` while turning the mouse wheel inside the view.
+
+Because of a Qt bug in updating views with huge numbers of items, an option has been added for disabling smooth scrolling (Preferences → Display → Disable smooth  scrolling).
 
 ### Tab DND
 
