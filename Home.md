@@ -168,7 +168,7 @@ For PDF files, you can install `graphicsmagick` and create `~/.local/share/thumb
 
 ```
 [Thumbnailer Entry]
-Exec=gm convert -quality 100 -thumbnail %s -flatten %i %o
+Exec=gm convert -quality 100 -thumbnail %s -flatten %i[0] %o
 MimeType=application/pdf;application/x-pdf;image/pdf;application/x-gzpostscript;application/postscript;application/vnd.ms-xpsdocument;
 ```
 
