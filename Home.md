@@ -21,6 +21,7 @@ Table of Contents
 - [Thumbnails](#thumbnails)
 - ["Admin Mode" vs. Root Instance](#admin-mode-vs-root-instance)
 - [Trusting Executables](#trusting-executables)
+- [Using Desktop under Wayland](#using-desktop-under-wayland)
 - [Custom Actions](#custom-actions)
 
 ### GVFS
@@ -203,6 +204,12 @@ You can select the option `Preferences → Behavior → Launch executable files 
 There is a safer way of trusting executables: you could right click them and check "Trust this executable" (or "Trust selected executables" in the case of multiple selection) if you really trust them. If an executable is a desktop entry, its special emblem will disappear.
 
 Like some other important properties, trusting executables requires GVFS. Without GVFS, the trust state will be lost in the next session.
+
+### Using Desktop under Wayland
+
+Since its version 2.0.0, PCManFM-Qt's desktop is fully functional under Wayland compositors which implement the `wlr-layer-shell` protocol, e.g., `wlroots`-based compositors like LabWC, Wayfire,…
+
+However, Qt cannot distinguish between the desktop geometry and the *available* desktop geometry under Wayland yet. The latter is the geometry excluding the areas reserved by the window manager for panels, task bars, etc. For this reason, you may need to change margins in `Desktop Preferences → General → Spacing → Margins of work area`, such that the desktop items do not go under the reserved areas.
 
 ### Custom Actions
 
