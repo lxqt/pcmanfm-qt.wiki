@@ -209,7 +209,7 @@ Like some other important properties, trusting executables requires GVFS. Withou
 
 Since its version 2.0.0, PCManFM-Qt's desktop is fully functional under Wayland compositors which implement the `wl-layer-shell` protocol, e.g., KWin and `wlroots`-based compositors like LabWC, Wayfire,…
 
-For avoiding the current problems of multi-screen desktops under Wayland, each screen is given its separate desktop with a separate items layout.
+For avoiding the current problems of multi-screen desktops under Wayland, each screen is given its separate desktop with a separate items layout in version 2.1.0.
 
 However, Qt cannot distinguish between the desktop geometry and the *available* desktop geometry under Wayland yet. The latter is the geometry excluding the areas reserved by the window manager for panels, task bars, etc. For this reason, you may need to change margins in `Desktop Preferences → General → Spacing → Margins of work area`, such that the desktop items do not go under the reserved areas.
 
