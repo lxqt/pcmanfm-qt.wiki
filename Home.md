@@ -181,6 +181,8 @@ The value of the `MimeType` key tells which file types should have thumbnails.
 
 The value of the `Exec` key tells how thumbnails are created. It is a command-line that depends on the thumbnailing application but it always includes three elements: `%s` for the image size, `%i` for the "input" (the file whose thumbnail should be created), and `%o` for the "output" (the thumbnail itself). You need to be familiar with the thumbnailing application to know how it can create an image with a specific size out of a file. Then replace input, output and image size with `%i`, `%o` and `%s` in its command-line respectively and put it in front of `Exec=`.
 
+In rare cases, you may want to disable a thumbnailer, which is installed as root, without removing its application. To do so, copy it from `/usr/share/thumbnailers/` (or `/usr/local/share/thumbnailers/`) to `~/.local/share/thumbnailers/`, change its `MimeType` line to something like `MimeType=application/nothing;`, and restart PCManFM-Qt.
+
 ### "Admin Mode" vs. Root Instance
 
 PCManFM-Qt can be launched as root under X11. The menu-item that does that is `Tools → Open Tab in Root Instance`. The command in `Preferences → Advanced → Switch user command` should be something like this:
