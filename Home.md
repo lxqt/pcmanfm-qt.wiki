@@ -220,7 +220,7 @@ However, Qt cannot distinguish between the desktop geometry and the *available* 
 Like in X11, PCManFM-Qt's destop draws the background under Wayland. But you can also let a Wayland wallpaper/background app draw the background of PCManFM-Qt's desktop. To do so, first set PCManFM-Qt's wallpaper to any transparent image — the simplest transparent image can be an SVG file like
 
 ```xml
-<svg width="200" version="1.1" xmlns="http://www.w3.org/2000/svg" height="200" viewBox="0 0 48 48"/>
+<svg width="200" version="1.1" xmlns="http://www.w3.org/2000/svg" height="200" viewBox="0 0 200 200"/>
 
 ```
 
