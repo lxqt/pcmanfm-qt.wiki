@@ -215,6 +215,17 @@ For avoiding the current problems of multi-screen desktops under Wayland, each s
 
 However, Qt cannot distinguish between the desktop geometry and the *available* desktop geometry under Wayland yet. The latter is the geometry excluding the areas reserved by the window manager for panels, task bars, etc. For this reason, you may need to change margins in `Desktop Preferences → General → Spacing → Margins of work area`, such that the desktop items do not go under the reserved areas.
 
+***
+
+Like in X11, PCManFM-Qt's destop draws the background under Wayland. But you can also let a Wayland wallpaper/background app draw the background of PCManFM-Qt's desktop. To do so, first set PCManFM-Qt's wallpaper to any transparent image — the simplest transparent image can be an SVG file like
+
+```xml
+<svg width="200" version="1.1" xmlns="http://www.w3.org/2000/svg" height="200" viewBox="0 0 48 48"/>
+
+```
+
+Then make sure that the wallpaper app starts *before* PCManFM-Qt's desktop — with a Wayland LXQt session, that will happen automatically if it is auto-started by the Wayland compositor. With this setup, PCManFM-Qt will draw desktop items, while the background will be drawn by the app.
+
 ### Custom Actions
 
 Custom actions are explained separately. See [Custom Actions](https://github.com/lxqt/pcmanfm-qt/wiki/custom_actions).
