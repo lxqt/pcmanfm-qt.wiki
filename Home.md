@@ -115,6 +115,8 @@ The icon of a folder can be changed in the *File Properties* dialog. Show *File 
 
 To remove the customized icon of a folder, open it, show the hidden files inside it and delete the hidden file named `.directory`.
 
+You can also edit the hidden file `.directory` and put any image path in front of `Icon=`. The path can be relative to the current folder.
+
 Icons of files cannot be changed because they show their mime types; they depend on the active icon theme.
 
 ### Emblems
