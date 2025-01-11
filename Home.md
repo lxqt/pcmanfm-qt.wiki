@@ -93,13 +93,15 @@ Each tab of PCManFM-Qt has a forward/backward history. To access and use it, rig
 
 If `View → Toolbars → Permanent filter bar` is checked, you should type inside the filter bar to filter files/folders. That may not be comfortable because you need to focus the filter bar for filtering and refocus the main view after filtering, e.g., by clicking inside them or using shortcuts.
 
-To filter files/folders more easily, you can *uncheck* the above-mentioned item and type *inside the main view*. Once you type the first letter, the filter bar appears and filtering starts, while the main view keeps the focus.
+To filter files/folders more easily, *uncheck* the above-mentioned item and type *inside the main view*. Once you type the first letter, the filter bar appears and filtering starts, while the main view keeps the focus.
 
 To remove filtering, just press `Escape` or click the Clear icon of the filter bar (`Ctrl + K` can also be used). If you had selected some files before removing the filter, your selection will be preserved.
 
 Let us call this a "transient filter bar". For the sake of consistency, if the filter bar is transient and *if there is no selection*, the first `Space` that is typed inside the view will only select the *current item*, without starting filtering. The current item may be marked by widget styles in different ways, e.g. it may have a dotted rectangle around its name or a faded line below it. There can only be one current item inside a focused widget. In Qt, the current item is selected by `Space` and deselected by `Ctrl + Space` everywhere; hence making an exception for the first `Space`.
 
 For pasting text into the transient filter bar, press `Shift + Insert` inside the view. Of course, you could also show and focus the filter bar with `Ctrl + I` but `Shift + Insert` guarantees that the focus remains on the view.
+
+*NOTE:* Pressing and holding `Backspace` is not a good way of clearing the transient filter bar because the selected file may change. Pressing `Escape` is always the best and easiest way.
 
 ### Bulk Renaming
 
