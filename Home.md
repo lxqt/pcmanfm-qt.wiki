@@ -217,7 +217,29 @@ Since its version 2.0.0, PCManFM-Qt's desktop is fully functional under Wayland 
 
 For avoiding the current problems of multi-screen desktops under Wayland, each screen is given its separate desktop with a separate items layout in version 2.1.0.
 
-However, Qt cannot distinguish between the desktop geometry and the *available* desktop geometry under Wayland yet. The latter is the geometry excluding the areas reserved by the window manager for panels, task bars, etc. For this reason, you may need to change margins in `Desktop Preferences → General → Spacing → Margins of work area`, such that the desktop items do not go under the reserved areas.
+Unfortunately, Qt cannot distinguish between the desktop geometry and the *available* desktop geometry under Wayland yet. The latter is the geometry excluding the areas reserved by the window manager for panels, task bars, etc. For this reason, you may need to change margins in `Desktop Preferences → General → Spacing → Margins of work area`, such that the desktop items do not go under the reserved areas.
+
+***
+
+However, if you set up your Wayland desktop, your X11 desktop will also be affected, and conversely. If you switch between X11 and Wayland frequently, you might not want that. Fortunately, PCManFM-Qt has a `--profile` option which can solve this problem:
+
+ 1. Make an executable script `lxqt-desktoploader` like this, which uses another profile on Wayland:
+
+```sh
+#!/bin/sh
+
+if [ "$XDG_SESSION_TYPE" = "wayland" ]; then
+    exec pcmanfm-qt --desktop --profile=lxqtWayland
+else
+    exec pcmanfm-qt --desktop --profile=lxqt
+fi
+```
+
+ 2. Put `/etc/xdg/autostart/lxqt-desktop.desktop` into the folder `~/.config/autostart/`, and change the value of its `Exec=` to the path of `lxqt-desktoploader`.
+ 3. Copy the folder `~/.config/pcmanfm-qt/lxqt` as `~/.config/pcmanfm-qt/lxqtwayland` to transfer your settings from X11 to Wayland.
+ 4. Log out and log in.
+
+Then the X11 and Wayland settings of PCManFM-Qt will be separate from each other and will not interfere with the other.
 
 ***
 
