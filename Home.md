@@ -221,7 +221,7 @@ Unfortunately, Qt cannot distinguish between the desktop geometry and the *avail
 
 ***
 
-However, if you set up your Wayland desktop, your X11 desktop will also be affected, and conversely. If you switch between X11 and Wayland frequently, you might not want that. Fortunately, PCManFM-Qt has a `--profile` option which can solve this problem:
+However, if you set up your Wayland desktop, your X11 desktop will also be affected, and conversely. If you switch between X11 and Wayland frequently, you might not want that. Fortunately, PCManFM-Qt has a `--profile` option which can solve this problem inside an LXQt session:
 
  1. Make an executable script `lxqt-desktoploader` like this, which uses another profile on Wayland:
 
