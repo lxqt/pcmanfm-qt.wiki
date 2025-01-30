@@ -239,7 +239,7 @@ fi
  3. Copy the folder `~/.config/pcmanfm-qt/lxqt` as `~/.config/pcmanfm-qt/lxqtwayland` to transfer your settings from X11 to Wayland.
  4. Log out and log in.
 
-Then the X11 and Wayland settings of PCManFM-Qt will be separate from each other and will not interfere with the other.
+Then the X11 and Wayland settings of PCManFM-Qt will be separate from each other and will not interfere with each other.
 
 ***
 
