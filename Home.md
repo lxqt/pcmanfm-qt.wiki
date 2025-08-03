@@ -229,7 +229,7 @@ However, if you set up your Wayland desktop, your X11 desktop will also be affec
 #!/bin/sh
 
 if [ "$XDG_SESSION_TYPE" = "wayland" ]; then
-    exec pcmanfm-qt --desktop --profile=lxqtWayland
+    exec pcmanfm-qt --desktop --profile=lxqtwayland
 else
     exec pcmanfm-qt --desktop --profile=lxqt
 fi
