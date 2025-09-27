@@ -21,6 +21,7 @@ Table of Contents
 - [Thumbnails](#thumbnails)
 - ["Admin Mode" vs. Root Instance](#admin-mode-vs-root-instance)
 - [Trusting Executables](#trusting-executables)
+- [Profiles](#profiles)
 - [Using Desktop under Wayland](#using-desktop-under-wayland)
 - [Custom Actions](#custom-actions)
 
@@ -211,6 +212,18 @@ There is a safer way of trusting executables: you could right click them and che
 
 Like some other important properties, trusting executables requires GVFS. Without GVFS, the trust state will be lost in the next session.
 
+### Profiles
+
+PCManFM-Qt has a `--profile` option, which can be used for having different configurations when needed. For example, this command starts the desktop module with the profile `myProfile`:
+
+```sh
+pcmanfm-qt --desktop --profile=myProfile
+```
+
+Users usually do not need to set it. It is set to `lxqt` when the desktop module is started by the LXQt Session and is `default` when omitted.
+
+When PCManFM-Qt is started with a profile `xyz`, it (creates and) uses the configuration files inside the folder `~/pcmanfm-qt/xyz/`. In this way, the application can be started with different configurations under different desktop environments. Please note that only the LXQt Session sets it automatically. If you need a specific profile for another DE, you should set it explicitly, e.g., in front of `Exec=` in a desktop entry that you may make for that DE.
+
 ### Using Desktop under Wayland
 
 Since its version 2.0.0, PCManFM-Qt's desktop is fully functional under Wayland compositors which implement the `wl-layer-shell` protocol, e.g., KWin and `wlroots`-based compositors like LabWC, Wayfire,…
@@ -221,7 +234,7 @@ Unfortunately, Qt cannot distinguish between the desktop geometry and the *avail
 
 ***
 
-However, if you set up your Wayland desktop, your X11 desktop will also be affected, and conversely. If you switch between X11 and Wayland frequently, you might not want that. Fortunately, PCManFM-Qt has a `--profile` option which can solve this problem inside an LXQt session:
+However, if you set up your Wayland desktop, your X11 desktop will also be affected, and conversely. If you switch between X11 and Wayland frequently, you might not want that. PCManFM-Qt's `--profile` option can solve this problem inside an LXQt session:
 
  1. Make an executable script `lxqt-desktoploader` like this, which uses another profile on Wayland:
 
