@@ -14,6 +14,7 @@ Table of Contents
 - [Permanently Deleting Files](#permanently-deleting-files)
 - [Forward/Backward History](#forwardbackward-history)
 - [Filter Bar](#filter-bar)
+- [Keyboard Navigation](#keyboard-navigation)
 - [Bulk Renaming](#bulk-renaming)
 - [Changing Folder Icons](#changing-folder-icons)
 - [Emblems](#emblems)
@@ -103,6 +104,14 @@ Let us call this a "transient filter bar". For the sake of consistency, if the f
 For pasting text into the transient filter bar, press `Shift + Insert` inside the view. Of course, you could also show and focus the filter bar with `Ctrl + I` but `Shift + Insert` guarantees that the focus remains on the view.
 
 *NOTE:* Pressing and holding `Backspace` is not a good way of clearing the transient filter bar because the selected file may change. Pressing `Escape` is always the best and easiest way.
+
+### Keyboard Navigation
+
+When a folder is opened, by default the first item is *focused* but not selected. The focused item is also called the *current item*, as mentioned in the previous section. In Qt, the current item is selected by (`Ctrl` +) `Space` and deselected by `Ctrl + Space`. This Qt behavior is inherited by PCManFM-Qt. Some users — especially those who come from the GTK world — may expect that the current item should be selected by an arrow key. That is not the case in Qt: arrow keys are directional by definition and so, they select the items around the current item.
+
+The `Escape` key changes the focus to the main view from anywhere, and `Ctrl + Escape` focuses the side-pane. To focus the path entry (aka. location bar), use `Ctrl + L`. Also, see `Help → Hidden Shortcuts` for more shortcuts.
+
+When the view is focused and the split view is activated (`F6`), the `Tab` key switches between the split views.
 
 ### Bulk Renaming
 
