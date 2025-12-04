@@ -109,7 +109,7 @@ For pasting text into the transient filter bar, press `Shift + Insert` inside th
 
 When a folder is opened, by default the first item is *focused* but not selected. The focused item is also called the *current item*, as mentioned in the previous section. In Qt, the current item is selected by (`Ctrl` +) `Space` and deselected by `Ctrl + Space`. This Qt behavior is inherited by PCManFM-Qt. Some users — especially those who come from the GTK world — may expect that the current item should be selected by an arrow key. That is not the case in Qt: arrow keys are directional by definition and so, they select the items around the current item.
 
-For changing the current item without selecting it, `Ctrl` plus an arrow key can be used. Then the new current item can be selected by `Ctrl + Space`. In this way, non-consecutive items can selected by using keyboard.
+For changing the current item without selecting it, `Ctrl` plus an arrow key can be used. Then the new current item can be selected by `Ctrl + Space`. In this way, non-consecutive items can be selected by using keyboard.
 
 The `Escape` key changes the focus to the main view from anywhere, and `Ctrl + Escape` focuses the side-pane. To focus the path entry (aka. location bar), use `Ctrl + L`. Also, see `Help → Hidden Shortcuts` for more shortcuts.
 
