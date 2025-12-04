@@ -103,7 +103,9 @@ Let us call this a "transient filter bar". For the sake of consistency, if the f
 
 For pasting text into the transient filter bar, press `Shift + Insert` inside the view. Of course, you could also show and focus the filter bar with `Ctrl + I` but `Shift + Insert` guarantees that the focus remains on the view.
 
-*NOTE:* Pressing and holding `Backspace` is not a good way of clearing the transient filter bar because the selected file may change. Pressing `Escape` is always the best and easiest way.
+
+> [!NOTE] 
+> Pressing and holding `Backspace` is not a good way of clearing the transient filter bar  because the selected file may change. Pressing `Escape` is always the best and easiest way.
 
 ### Keyboard Navigation
 
