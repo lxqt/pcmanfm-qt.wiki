@@ -167,7 +167,7 @@ Then, the folders `Public` and `Templates` as well as the file `Certain File` in
 
 ### Thumbnails
 
-PCManFM-Qt (actually, `libfm-qt`) creates thumbnails of images internally — installation of `qt-imageformats` and [`kimageformats`](https://api.kde.org/frameworks/kimageformats/html/index.html) can extend the range of its supported formats considerably — but it can also use external thumbnailers for other formats or kinds of files.
+PCManFM-Qt (actually, `libfm-qt`) creates thumbnails of images internally — installation of `qt-imageformats` and [`kimageformats`](https://invent.kde.org/frameworks/kimageformats) can extend the range of its supported formats considerably — but it can also use external thumbnailers for other formats or kinds of files.
 
 User-defined thumbnailers can be created inside the directory `~/.local/share/thumbnailers`. For each new thumbnailer to be seen, PCManFM-Qt needs to be restarted from *LXQt Session Settings* → *Desktop*.
 
